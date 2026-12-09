@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume | Jiraporn</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        * {
+            font-family: 'Prompt', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f9ff;
+            color: #334155;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: #ffffff;
+            border-right: 1px solid #e2eaf5;
+            padding: 30px 20px;
+        }
+
+        .profile-img {
+            width: 115px;
+            height: 115px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #dceeff;
+        }
+
+        .profile-name {
+            color: #174f83;
+            font-weight: 600;
+        }
+
+        .sidebar .nav-link {
+            color: #64748b;
+            padding: 12px 15px;
+            margin-bottom: 7px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .sidebar .nav-link:hover,
+        .sidebar .nav-link.active {
+            background: #eaf4ff;
+            color: #1676c5;
+        }
+
+        .sidebar .nav-link i {
+            margin-right: 10px;
+        }
+
+        /* Main */
+        .main-content {
+            margin-left: 260px;
+            padding: 45px;
+        }
+
+        .welcome {
+            background: #e8f3ff;
+            padding: 40px;
+            border-radius: 18px;
+            margin-bottom: 30px;
+        }
+
+        .welcome h1 {
+            color: #174f83;
+            font-weight: 700;
+        }
+
+        .section-card {
+            background: #ffffff;
+            padding: 28px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            border: 1px solid #edf2f7;
+            transition: 0.3s;
+        }
+
+        .section-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(38, 100, 160, 0.08);
+        }
+
+        .section-title {
+            color: #176eb3;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 22px;
+        }
+
+        .section-title i {
+            margin-right: 8px;
+        }
+
+        .skill {
+            display: inline-block;
+            padding: 8px 16px;
+            margin: 5px;
+            background: #edf6ff;
+            color: #176eb3;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .timeline {
+            border-left: 3px solid #b9dcff;
+            padding-left: 20px;
+        }
+
+        .timeline h6 {
+            color: #176eb3;
+            font-weight: 600;
+        }
+
+        .footer {
+            color: #94a3b8;
+            font-size: 13px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid #e2eaf5;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .welcome {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- SIDEBAR NAVBAR -->
+<nav class="sidebar">
+
+    <div class="text-center mb-4">
+        <img src="sutiwat.jpg" class="profile-img mb-3" alt="Profile">
+
+        <h5 class="profile-name">จิราพร อินกลาง</h5>
+        <p class="text-secondary small">Information Systems Student</p>
+    </div>
+
+    <hr>
+
+    <p class="text-secondary small fw-semibold px-3">
+        PERSONAL INFORMATION
+    </p>
+
+    <div class="px-3 small mb-4">
+        <p><i class="bi bi-geo-alt text-primary"></i> บุรีรัมย์</p>
+        <p><i class="bi bi-envelope text-primary"></i> thewto4@email.com</p>
+        <p><i class="bi bi-telephone text-primary"></i> 092-999-6627</p>
+    </div>
+
+    <hr>
+
+    <p class="text-secondary small fw-semibold px-3">
+        MENU
+    </p>
+
+    <ul class="nav flex-column">
+        <li class="nav-item">
+            <a class="nav-link active" href="#home">
+                <i class="bi bi-house"></i> หน้าแรก
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#about">
+                <i class="bi bi-person"></i> เกี่ยวกับฉัน
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#education">
+                <i class="bi bi-mortarboard"></i> การศึกษา
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#skills">
+                <i class="bi bi-laptop"></i> ทักษะ
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="#experience">
+                <i class="bi bi-briefcase"></i> ประสบการณ์
+            </a>
+        </li>
+    </ul>
+
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- HOME -->
+    <section id="home" class="welcome">
+
+        <p class="text-primary fw-semibold small">
+            WELCOME TO MY RESUME
+        </p>
+
+        <h1>สวัสดีค่ะ!</h1>
+
+        <h2 class="fw-semibold mb-3">
+            จิราพร อินกลาง
+        </h2>
+
+        <p class="text-secondary">
+            นักศึกษาสาขาระบบสารสนเทศ
+            มีความสนใจด้านเทคโนโลยีสารสนเทศ
+            การพัฒนาเว็บไซต์ และการเขียนโปรแกรม
+        </p>
+
+        <a href="#about" class="btn btn-primary rounded-pill px-4 mt-2">
+            เกี่ยวกับฉัน <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-card">
+
+        <h4 class="section-title">
+            <i class="bi bi-person-circle"></i>
+            เกี่ยวกับฉัน
+        </h4>
+
+        <p class="text-secondary">
+            เป็นผู้ที่มีความรับผิดชอบ ตั้งใจทำงาน
+            มีใจรักการบริการ สามารถทำงานร่วมกับผู้อื่นได้
+            พร้อมเรียนรู้สิ่งใหม่ ๆ และพัฒนาทักษะของตนเองอยู่เสมอ
+        </p>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section-card">
+
+        <h4 class="section-title">
+            <i class="bi bi-mortarboard"></i>
+            ประวัติการศึกษา
+        </h4>
+
+        <div class="timeline">
+
+            <h6>ระดับปริญญาตรี</h6>
+
+            <p class="mb-1">
+                สาขาระบบสารสนเทศ
+            </p>
+
+            <p class="text-secondary small">
+                คณะบริหารธุรกิจ
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-card">
+
+        <h4 class="section-title">
+            <i class="bi bi-laptop"></i>
+            ทักษะความสามารถ
+        </h4>
+
+        <div>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Bootstrap 5</span>
+            <span class="skill">PHP</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">Microsoft Office</span>
+            <span class="skill">การขายสินค้า</span>
+            <span class="skill">การบริการ</span>
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section-card">
+
+        <h4 class="section-title">
+            <i class="bi bi-briefcase"></i>
+            ประสบการณ์การทำงาน
+        </h4>
+
+        <div class="timeline">
+
+            <h6>พนักงานบริการฝ่ายประชาสัมพันธ์</h6>
+
+            <p class="text-secondary">
+                มีประสบการณ์ด้านการให้บริการและประชาสัมพันธ์
+                ติดต่อประสานงานและให้ข้อมูลแก่ผู้ใช้บริการ
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        © 2026 Jiraporn Resume | Designed with Bootstrap 5
+    </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // เปลี่ยนสีเมนูตามหัวข้อที่เลือก
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            navLinks.forEach(item => item.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
